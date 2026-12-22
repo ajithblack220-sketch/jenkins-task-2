@@ -17,4 +17,4 @@ echo "Build Status: SUCCESS"
 echo "================================"
 echo " Jenkins Build Completed"
 echo "================================"
-Automatic build trigger test
+echo "Automatic build trigger test"
